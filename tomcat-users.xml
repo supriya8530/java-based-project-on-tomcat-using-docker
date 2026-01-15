@@ -1,0 +1,10 @@
+<tomcat-users>
+  <!-- Define roles -->
+  <role rolename="manager-gui"/>
+  <role rolename="manager-script"/>
+  <role rolename="manager-status"/>
+
+  <!-- Define users with appropriate roles -->
+  <user username="admin" password="admin123" roles="manager-gui,manager-status"/>
+  <user username="deploy" password="deploy123" roles="manager-script"/>
+</tomcat-users>
